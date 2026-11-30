@@ -1,0 +1,42 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 密钥与本地配置（绝不提交）
+.env
+*.key
+secrets.*
+
+# 系统文件
+Thumbs.db
+desktop.ini
+
+# 安装包、压缩包（别把 60MB 的 exe 提交上去）
+*.exe
+*.msi
+*.zip
+*.7z
+
+# 沙盒修复留下的备份
+.acl-recovery/
+
+# 评测失败样本属于个人数据，先不上传
+04-练习/项目台账/golden/
+
+# ��ʱ̽��ű�
+_probe.py
+
+
+# 放弃的方向，只留本地
+99-归档/
+
+
+# 真实数据只在本地
+04-练习/项目台账/data-local/
+

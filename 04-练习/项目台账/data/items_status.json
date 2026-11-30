@@ -1,0 +1,568 @@
+{
+  "generated": "2026-11-30",
+  "items": [
+    {
+      "item_id": "huabo_points",
+      "project": "甲电气弱电项目",
+      "stage": "方案",
+      "name": "图纸与点位口径确认",
+      "owner": "王强",
+      "owner_org": "甲方-维护部",
+      "next_action": "核对点位到底是 58 还是 57，并让客户书面确认",
+      "next_due": "2026-11-25",
+      "due_note": "",
+      "status": "逾期",
+      "gap": 5,
+      "done_when": "客户书面确认点位数（58 或修正值）",
+      "evidence": "客户在群内明确回复数字",
+      "note": "赵总数出 57，王强答“差不多”，口径未定",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": [
+        {
+          "seq": 2,
+          "ts": "2026-11-24 11:29",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "甲厂新厂区弱电点位图1118(5).dwg",
+          "source": "原图"
+        },
+        {
+          "seq": 3,
+          "ts": "2026-11-24 11:29",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "@王强 关于图纸的问题，这个群里沟通哈",
+          "source": "原图"
+        },
+        {
+          "seq": 4,
+          "ts": "2026-11-24 11:29",
+          "name": "王强",
+          "org": "甲方-维护部",
+          "text": "确认一下，监控是58个点位，录像一个月，无线是全覆盖1楼和4楼",
+          "source": "原图"
+        },
+        {
+          "seq": 6,
+          "ts": "2026-11-24 11:29",
+          "name": "赵敏",
+          "org": "甲电气",
+          "text": "👌👌👌",
+          "source": "原图"
+        },
+        {
+          "seq": 7,
+          "ts": "2026-11-24 11:40",
+          "name": "赵敏",
+          "org": "甲电气",
+          "text": "我这边数起来57😂😂，1个差在哪里",
+          "source": "原图"
+        },
+        {
+          "seq": 8,
+          "ts": "2026-11-24 11:41",
+          "name": "王强",
+          "org": "甲方-维护部",
+          "text": "没事，差不多的，我核算下，明天给你报价",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "pingfanfan_pay",
+      "project": "丙咨询项目",
+      "stage": "录收",
+      "name": "付款",
+      "owner": "李明",
+      "owner_org": "甲方单位",
+      "next_action": "答复付款时间，并确认对应合同节点",
+      "next_due": "2026-11-26",
+      "due_note": "",
+      "status": "逾期",
+      "gap": 4,
+      "done_when": "款项到账",
+      "evidence": "银行到账记录",
+      "note": "孙婷问“今天支付的么”，无人答复",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": [
+        {
+          "seq": 6,
+          "ts": "2026-11-25 9:09",
+          "name": "孙婷",
+          "org": "戊咨询",
+          "text": "今天支付的了么",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "pingfanfan_accept",
+      "project": "丙咨询项目",
+      "stage": "录收",
+      "name": "验收签收（原件）",
+      "owner": "孙婷",
+      "owner_org": "戊咨询",
+      "next_action": "确认原件是否已寄出/已收到",
+      "next_due": "",
+      "due_note": "",
+      "status": "悬空",
+      "gap": null,
+      "done_when": "原件到我方 + 双方签字齐全",
+      "evidence": "原件扫描件 + 寄送记录",
+      "note": "对方称“你同事那边已经签收”，但我方未见原件；无时间约定",
+      "manual_note": "11-30 核实：仍待确认，原件未到",
+      "manual_source": "本人确认",
+      "msgs": [
+        {
+          "seq": 1,
+          "ts": "时间不明",
+          "name": "孙婷",
+          "org": "戊咨询",
+          "text": "……能在你同事那边签不出么",
+          "source": "转录（原文截断）"
+        },
+        {
+          "seq": 2,
+          "ts": "时间不明",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "不行要原件的",
+          "source": "转录（缺时间）"
+        },
+        {
+          "seq": 3,
+          "ts": "2026-11-24 11:31",
+          "name": "孙婷",
+          "org": "戊咨询",
+          "text": "其他没有什么要改要盖了吧",
+          "source": "原图"
+        },
+        {
+          "seq": 4,
+          "ts": "2026-11-24 11:31",
+          "name": "孙婷",
+          "org": "戊咨询",
+          "text": "你同事那边签收了已经",
+          "source": "原图"
+        },
+        {
+          "seq": 5,
+          "ts": "2026-11-24 11:31",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "其他就没有了",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "jinkai_docs",
+      "project": "丁智能数字化改造项目",
+      "stage": "录收",
+      "name": "补齐审计材料（明细账/验收单/制度）",
+      "owner": "李明",
+      "owner_org": "甲方单位",
+      "next_action": "向服务商索取明细账",
+      "next_due": "",
+      "due_note": "",
+      "status": "悬空",
+      "gap": null,
+      "done_when": "三类材料齐备并交审计",
+      "evidence": "材料清单 + 提交记录",
+      "note": "10:05 提出，全天未见到明细账",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": [
+        {
+          "seq": 1,
+          "ts": "2026-11-30 10:05",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "还缺与服务商之间明细账、验收单、制度@某某甲",
+          "source": "原图"
+        },
+        {
+          "seq": 2,
+          "ts": "2026-11-30 10:05",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "验收单时间我们写几号呢？制度有没有其他企业可以参考的发一下",
+          "source": "原图"
+        },
+        {
+          "seq": 7,
+          "ts": "2026-11-30 10:12",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "制度和验收单时间这两个问题呢@某某乙",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "jinkai_ledger",
+      "project": "丁智能数字化改造项目",
+      "stage": "录收",
+      "name": "与服务商之间的明细账",
+      "owner": "郑立",
+      "owner_org": "甲方单位",
+      "next_action": "服务商提供明细账",
+      "next_due": "",
+      "due_note": "",
+      "status": "悬空",
+      "gap": null,
+      "done_when": "服务商提供明细账并核对一致",
+      "evidence": "明细账文件",
+      "note": "明确缺失项，全天无人回应",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": [
+        {
+          "seq": 1,
+          "ts": "2026-11-30 10:05",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "还缺与服务商之间明细账、验收单、制度@某某甲",
+          "source": "原图"
+        },
+        {
+          "seq": 2,
+          "ts": "2026-11-30 10:05",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "验收单时间我们写几号呢？制度有没有其他企业可以参考的发一下",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "jinkai_seal",
+      "project": "丁智能数字化改造项目",
+      "stage": "录收",
+      "name": "制度盖章（第一、二页）并回传",
+      "owner": "刘敏",
+      "owner_org": "丁智能",
+      "next_action": "刘敏盖章后回传",
+      "next_due": "",
+      "due_note": "",
+      "status": "悬空",
+      "gap": null,
+      "done_when": "盖章件回传并归档",
+      "evidence": "盖章扫描件",
+      "note": "16:05 明确“盖第一页第二页”，未约定回传时间",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": [
+        {
+          "seq": 10,
+          "ts": "2026-11-30 10:36",
+          "name": "刘敏",
+          "org": "丁智能",
+          "text": "丁智能有限公司项目管理制度.docx",
+          "source": "原图"
+        },
+        {
+          "seq": 11,
+          "ts": "2026-11-30 10:36",
+          "name": "刘敏",
+          "org": "丁智能",
+          "text": "丁智能有限公司财务管理制度.docx",
+          "source": "原图"
+        },
+        {
+          "seq": 12,
+          "ts": "2026-11-30 10:36",
+          "name": "刘敏",
+          "org": "丁智能",
+          "text": "@某某乙 麻烦帮忙看看这个制度可以吗？",
+          "source": "原图"
+        },
+        {
+          "seq": 13,
+          "ts": "2026-11-30 10:36",
+          "name": "刘敏",
+          "org": "丁智能",
+          "text": "需要加盖公章吗",
+          "source": "原图"
+        },
+        {
+          "seq": 14,
+          "ts": "2026-11-30 10:36",
+          "name": "刘敏",
+          "org": "丁智能",
+          "text": "落款需要时间吗？",
+          "source": "原图"
+        },
+        {
+          "seq": 15,
+          "ts": "2026-11-30 10:37",
+          "name": "郑立",
+          "org": "甲方单位",
+          "text": "这个制度是发给审计的 直接盖个章给她看下就可以了",
+          "source": "原图"
+        },
+        {
+          "seq": 19,
+          "ts": "2026-11-30 10:38",
+          "name": "刘敏",
+          "org": "丁智能",
+          "text": "收到",
+          "source": "原图"
+        },
+        {
+          "seq": 20,
+          "ts": "2026-11-30 16:05",
+          "name": "郑立",
+          "org": "甲方单位",
+          "text": "这个您盖下章，第一页第二页，其他的不用打印，只是供您看的",
+          "source": "原图"
+        },
+        {
+          "seq": 21,
+          "ts": "2026-11-30 16:05",
+          "name": "郑立",
+          "org": "甲方单位",
+          "text": "丁智能有限公司...佑明版式1130）.docx",
+          "source": "原图"
+        },
+        {
+          "seq": 22,
+          "ts": "2026-11-30 16:05",
+          "name": "郑立",
+          "org": "甲方单位",
+          "text": "@丁_^赛霞",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "kenaida_accept",
+      "project": "乙机电数改项目",
+      "stage": "录收",
+      "name": "验收完成",
+      "owner": "李明",
+      "owner_org": "甲方单位",
+      "next_action": "敲定 1 月验收的具体日期",
+      "next_due": "2027-01-31",
+      "due_note": "1 月内，具体日期未定",
+      "status": "跟进中",
+      "gap": 62,
+      "done_when": "验收通过并出具验收单",
+      "evidence": "验收单",
+      "note": "节点来自 11 月面访",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": []
+    },
+    {
+      "item_id": "kenaida_docs",
+      "project": "乙机电数改项目",
+      "stage": "方案",
+      "name": "数改支撑 + 资料整理",
+      "owner": "郑立",
+      "owner_org": "甲方单位",
+      "next_action": "整理数改支撑材料（陈杰协同）",
+      "next_due": "2026-12-31",
+      "due_note": "12 月二次检测前，具体日期未定",
+      "status": "跟进中",
+      "gap": 31,
+      "done_when": "资料齐套，能满足二次检测要求",
+      "evidence": "资料清单与整理后的文件包",
+      "note": "分工来自 11 月面访，无聊天记录",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": []
+    },
+    {
+      "item_id": "kenaida_data",
+      "project": "乙机电数改项目",
+      "stage": "方案",
+      "name": "乙数据收集",
+      "owner": "钱总",
+      "owner_org": "乙机电",
+      "next_action": "推动钱总完成数据收集",
+      "next_due": "2026-12-31",
+      "due_note": "12 月二次检测前，具体日期未定",
+      "status": "跟进中",
+      "gap": 31,
+      "done_when": "客户侧数据收齐并移交",
+      "evidence": "数据移交记录",
+      "note": "分工来自 11 月面访，无聊天记录",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": []
+    },
+    {
+      "item_id": "kenaida_shot",
+      "project": "乙机电数改项目",
+      "stage": "方案",
+      "name": "软件截图",
+      "owner": "周总",
+      "owner_org": "己软件",
+      "next_action": "催周总提供软件截图",
+      "next_due": "2026-12-31",
+      "due_note": "12 月二次检测前，具体日期未定",
+      "status": "跟进中",
+      "gap": 31,
+      "done_when": "截图交付并可用于检测材料",
+      "evidence": "截图文件",
+      "note": "分工来自 11 月面访，无聊天记录",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": []
+    },
+    {
+      "item_id": "kenaida_recheck",
+      "project": "乙机电数改项目",
+      "stage": "交付",
+      "name": "二次检测",
+      "owner": "李明",
+      "owner_org": "甲方单位",
+      "next_action": "敲定 12 月二次检测的具体日期",
+      "next_due": "2026-12-31",
+      "due_note": "12 月内，具体日期未定",
+      "status": "跟进中",
+      "gap": 31,
+      "done_when": "检测通过",
+      "evidence": "检测报告",
+      "note": "节点来自 11 月面访",
+      "manual_note": "",
+      "manual_source": "",
+      "msgs": []
+    },
+    {
+      "item_id": "huabo_quote",
+      "project": "甲电气弱电项目",
+      "stage": "商务",
+      "name": "报价",
+      "owner": "王强",
+      "owner_org": "甲方-维护部",
+      "next_action": "电话确认 + 现场确认赵总对报价的意见",
+      "next_due": "2026-12-01",
+      "due_note": "客户今天不回，明天跟进",
+      "status": "跟进中",
+      "gap": 1,
+      "done_when": "报价单已发出 且 客户回复接受或议价",
+      "evidence": "报价单文件 + 客户回复",
+      "note": "11-30 已报价；约定 12-01 电话+现场跟进",
+      "manual_note": "11-30 已提供报价给赵总",
+      "manual_source": "本人确认",
+      "msgs": [
+        {
+          "seq": 8,
+          "ts": "2026-11-24 11:41",
+          "name": "王强",
+          "org": "甲方-维护部",
+          "text": "没事，差不多的，我核算下，明天给你报价",
+          "source": "原图"
+        }
+      ]
+    },
+    {
+      "item_id": "kenaida_visit",
+      "project": "乙机电数改项目",
+      "stage": "方案",
+      "name": "现场对接（四方到场）",
+      "owner": "李明",
+      "owner_org": "甲方单位",
+      "next_action": "（已完成）",
+      "next_due": "",
+      "due_note": "",
+      "status": "已完成",
+      "gap": null,
+      "done_when": "四方到场并明确分工与后续节点",
+      "evidence": "面访（无书面记录）",
+      "note": "",
+      "manual_note": "钱总、周总、郑立、陈杰到场；已明确分工与两个节点（12 月二次检测、1 月验收）",
+      "manual_source": "面访",
+      "msgs": [
+        {
+          "seq": 1,
+          "ts": "时间不明",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "钱总，我们这周三上午过来",
+          "source": "转录（缺时间）"
+        },
+        {
+          "seq": 2,
+          "ts": "时间不明",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "大概9点半过来",
+          "source": "转录（缺时间）"
+        },
+        {
+          "seq": 3,
+          "ts": "2026-11-23 9:26",
+          "name": "钱总",
+          "org": "乙机电",
+          "text": "好的",
+          "source": "原图"
+        },
+        {
+          "seq": 5,
+          "ts": "时间不明",
+          "name": "钱总",
+          "org": "乙机电",
+          "text": "需要什么资料，接下来要和谁对接，具体什么要求，咱们一次性做个安排",
+          "source": "转录（缺时间）"
+        },
+        {
+          "seq": 6,
+          "ts": "时间不明",
+          "name": "钱总",
+          "org": "乙机电",
+          "text": "你和周总也约一下",
+          "source": "转录（缺时间）"
+        },
+        {
+          "seq": 7,
+          "ts": "时间不明",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "周总那边已经约好了",
+          "source": "转录（缺时间）"
+        }
+      ]
+    },
+    {
+      "item_id": "jinkai_accept_date",
+      "project": "丁智能数字化改造项目",
+      "stage": "录收",
+      "name": "验收单时间",
+      "owner": "郑立",
+      "owner_org": "甲方单位",
+      "next_action": "（已完成）",
+      "next_due": "",
+      "due_note": "",
+      "status": "已完成",
+      "gap": null,
+      "done_when": "验收单日期确定且客户认可",
+      "evidence": "验收单",
+      "note": "",
+      "manual_note": "郑立 10:20 回复“验收单时间已加了”",
+      "manual_source": "群内回复",
+      "msgs": [
+        {
+          "seq": 2,
+          "ts": "2026-11-30 10:05",
+          "name": "李明",
+          "org": "甲方单位",
+          "text": "验收单时间我们写几号呢？制度有没有其他企业可以参考的发一下",
+          "source": "原图"
+        },
+        {
+          "seq": 8,
+          "ts": "2026-11-30 10:20",
+          "name": "郑立",
+          "org": "甲方单位",
+          "text": "验收单时间已加了",
+          "source": "原图"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "_说明": "v2：speaker 拆成 sender_id + name_raw；side 拆成 org_id。人员与组织见 people.json。",
+  "_更新": "2026-11-30",
+  "chats": [
+    {
+      "chat_id": "huabo",
+      "project": "甲电气弱电项目",
+      "anchor": "2026-11-24",
+      "note": "群聊「甲互感电信项目沟通群(8)」，图1完整版",
+      "messages": [
+        {
+          "ts": "",
+          "sender_id": "p_system",
+          "name_raw": "系统",
+          "org_id": "org_wechat",
+          "kind": "system",
+          "text": "你邀请“维护支局王强”加入了群聊"
+        },
+        {
+          "ts": "11:29",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "甲厂新厂区弱电点位图1118(5).dwg",
+          "meta": "8.7M"
+        },
+        {
+          "ts": "11:29",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "@王强 关于图纸的问题，这个群里沟通哈"
+        },
+        {
+          "ts": "11:29",
+          "sender_id": "p_luyun",
+          "name_raw": "王强",
+          "org_id": "org_dx_weihu",
+          "kind": "text",
+          "text": "确认一下，监控是58个点位，录像一个月，无线是全覆盖1楼和4楼"
+        },
+        {
+          "ts": "11:29",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "@赵敏"
+        },
+        {
+          "ts": "11:29",
+          "sender_id": "p_huangzong",
+          "name_raw": "赵总",
+          "org_id": "org_huabo",
+          "kind": "emoji",
+          "text": "👌👌👌"
+        },
+        {
+          "ts": "11:40",
+          "sender_id": "p_huangzong",
+          "name_raw": "赵总",
+          "org_id": "org_huabo",
+          "kind": "text",
+          "text": "我这边数起来57😂😂，1个差在哪里"
+        },
+        {
+          "ts": "11:41",
+          "sender_id": "p_luyun",
+          "name_raw": "王强",
+          "org_id": "org_dx_weihu",
+          "kind": "text",
+          "text": "没事，差不多的，我核算下，明天给你报价"
+        },
+        {
+          "ts": "11:50",
+          "sender_id": "p_huangzong",
+          "name_raw": "赵总",
+          "org_id": "org_huabo",
+          "kind": "text",
+          "text": "好"
+        }
+      ]
+    },
+    {
+      "chat_id": "kenaida",
+      "project": "乙机电数改项目",
+      "anchor": "2026-11-24",
+      "note": "与钱总的私聊，图2",
+      "messages": [
+        {
+          "ts": "",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "钱总，我们这周三上午过来"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "大概9点半过来"
+        },
+        {
+          "ts": "星期一 9:26",
+          "sender_id": "p_wuzong",
+          "name_raw": "钱总",
+          "org_id": "org_kenaida",
+          "kind": "text",
+          "text": "好的"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_wuzong",
+          "name_raw": "钱总",
+          "org_id": "org_kenaida",
+          "kind": "text",
+          "text": "李明"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_wuzong",
+          "name_raw": "钱总",
+          "org_id": "org_kenaida",
+          "kind": "text",
+          "text": "需要什么资料，接下来要和谁对接，具体什么要求，咱们一次性做个安排"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_wuzong",
+          "name_raw": "钱总",
+          "org_id": "org_kenaida",
+          "kind": "text",
+          "text": "你和周总也约一下"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "周总那边已经约好了"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_wuzong",
+          "name_raw": "钱总",
+          "org_id": "org_kenaida",
+          "kind": "text",
+          "text": "好的"
+        }
+      ]
+    },
+    {
+      "chat_id": "pingfanfan",
+      "project": "丙咨询项目",
+      "anchor": "2026-11-26",
+      "note": "与孙婷的私聊，图3；首条被截断",
+      "messages": [
+        {
+          "ts": "",
+          "sender_id": "p_wutingting",
+          "name_raw": "孙婷",
+          "org_id": "org_jianfeng",
+          "kind": "text",
+          "text": "……能在你同事那边签不出么",
+          "meta": "消息被截断，开头缺失"
+        },
+        {
+          "ts": "",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "不行要原件的"
+        },
+        {
+          "ts": "星期二 11:31",
+          "sender_id": "p_wutingting",
+          "name_raw": "孙婷",
+          "org_id": "org_jianfeng",
+          "kind": "text",
+          "text": "其他没有什么要改要盖了吧"
+        },
+        {
+          "ts": "星期二 11:31",
+          "sender_id": "p_wutingting",
+          "name_raw": "孙婷",
+          "org_id": "org_jianfeng",
+          "kind": "text",
+          "text": "你同事那边签收"
+        },
+        {
+          "ts": "星期二 11:31",
+          "sender_id": "p_wutingting",
+          "name_raw": "孙婷",
+          "org_id": "org_jianfeng",
+          "kind": "text",
+          "text": "了"
+        },
+        {
+          "ts": "星期二 11:31",
+          "sender_id": "p_wutingting",
+          "name_raw": "孙婷",
+          "org_id": "org_jianfeng",
+          "kind": "text",
+          "text": "已经"
+        },
+        {
+          "ts": "星期二 11:31",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "其他就没有了"
+        },
+        {
+          "ts": "昨天 9:09",
+          "sender_id": "p_wutingting",
+          "name_raw": "孙婷",
+          "org_id": "org_jianfeng",
+          "kind": "text",
+          "text": "今天支付的了么"
+        }
+      ]
+    },
+    {
+      "chat_id": "jinkai",
+      "project": "丁智能数字化改造项目",
+      "anchor": "2026-11-30",
+      "note": "群聊「丁数改沟通群(10)」，2026-11-30 全天；@某某乙/@某某甲 称谓不确定",
+      "messages": [
+        {
+          "ts": "10:05",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "还缺与服务商之间明细账、验收单、制度@某某甲"
+        },
+        {
+          "ts": "10:05",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "验收单时间我们写几号呢？制度有没有其他企业可以参考的发一下"
+        },
+        {
+          "ts": "10:05",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "text",
+          "text": "我也是晕的"
+        },
+        {
+          "ts": "10:05",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "03-报价清单-浙江省公众信息产...530600.pdf",
+          "meta": "1.1MB"
+        },
+        {
+          "ts": "10:05",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "02-浙江省公众信息产业有限公司...限公司.pdf",
+          "meta": "6.5MB"
+        },
+        {
+          "ts": "10:08",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "最新合同"
+        },
+        {
+          "ts": "10:12",
+          "sender_id": "p_zhangjunjie",
+          "name_raw": "我方",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "制度和验收单时间这两个问题呢@某某乙"
+        },
+        {
+          "ts": "10:20",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "验收单时间已加了"
+        },
+        {
+          "ts": "10:20",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "丁智能有限公司数字化工厂...10）.pdf",
+          "meta": "469.2KB"
+        },
+        {
+          "ts": "10:36",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "file",
+          "text": "丁智能有限公司项目管理制度.docx",
+          "meta": "19.0KB"
+        },
+        {
+          "ts": "10:36",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "file",
+          "text": "丁智能有限公司财务管理制度.docx",
+          "meta": "19.6KB"
+        },
+        {
+          "ts": "10:36",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "text",
+          "text": "@某某乙 麻烦帮忙看看这个制度可以吗？"
+        },
+        {
+          "ts": "10:36",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "text",
+          "text": "需要加盖公章吗"
+        },
+        {
+          "ts": "10:36",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "text",
+          "text": "落款需要时间吗？"
+        },
+        {
+          "ts": "10:37",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "这个制度是发给审计的 直接盖个章给她看下就可以了"
+        },
+        {
+          "ts": "10:37",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "我之前弄过的"
+        },
+        {
+          "ts": "10:37",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "08-丁智能有限公司-数字...管理制度.pdf",
+          "meta": "248.6KB"
+        },
+        {
+          "ts": "10:37",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "07-丁智能有限公司-财务管理制度.pdf",
+          "meta": "250.7KB"
+        },
+        {
+          "ts": "10:38",
+          "sender_id": "p_zhaosaixia",
+          "name_raw": "丁_^刘敏",
+          "org_id": "org_jinkai",
+          "kind": "text",
+          "text": "收到"
+        },
+        {
+          "ts": "16:05",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "这个您盖下章，第一页第二页，其他的不用打印，只是供您看的",
+          "meta": "原标签：下午4:05"
+        },
+        {
+          "ts": "16:05",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "file",
+          "text": "丁智能有限公司...佑明版式1130）.docx",
+          "meta": "12.4MB"
+        },
+        {
+          "ts": "16:05",
+          "sender_id": "p_shenli",
+          "name_raw": "数码城 郑立",
+          "org_id": "org_dx",
+          "kind": "text",
+          "text": "@丁_^赛霞"
+        }
+      ]
+    }
+  ]
+}

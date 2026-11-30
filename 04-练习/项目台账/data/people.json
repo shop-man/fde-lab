@@ -1,0 +1,227 @@
+{
+  "_说明": "人员与组织主数据 v1。手工维护，改动要留日期。",
+  "_更新": "2026-11-30",
+  "orgs": [
+    {
+      "org_id": "org_dx",
+      "name": "甲方单位",
+      "type": "我方"
+    },
+    {
+      "org_id": "org_dx_weihu",
+      "name": "甲方-维护部",
+      "type": "我方",
+      "parent": "org_dx"
+    },
+    {
+      "org_id": "org_dx_xinchan",
+      "name": "甲方-信产",
+      "type": "我方",
+      "parent": "org_dx"
+    },
+    {
+      "org_id": "org_huabo",
+      "name": "甲电气",
+      "type": "客户"
+    },
+    {
+      "org_id": "org_kenaida",
+      "name": "乙机电",
+      "type": "客户"
+    },
+    {
+      "org_id": "org_jianfeng",
+      "name": "戊咨询",
+      "type": "供应商"
+    },
+    {
+      "org_id": "org_sumu",
+      "name": "己软件",
+      "type": "供应商",
+      "note": "待确认全称"
+    },
+    {
+      "org_id": "org_wechat",
+      "name": "微信系统",
+      "type": "系统"
+    },
+    {
+      "org_id": "org_jinkai",
+      "name": "丁智能",
+      "type": "客户"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "p_zhangjunjie",
+      "name": "李明",
+      "aliases": [
+        "我方",
+        "李明"
+      ],
+      "org_id": "org_dx",
+      "role": "项目经理",
+      "note": "群里的绿框发言者就是本人；'我方'是旧写法，统一归到这里",
+      "scope": [
+        "资料",
+        "对接",
+        "节点",
+        "资源",
+        "统筹",
+        "议程",
+        "进度"
+      ]
+    },
+    {
+      "person_id": "p_luyun",
+      "name": "王强",
+      "aliases": [
+        "维护支局王强"
+      ],
+      "org_id": "org_dx_weihu",
+      "role": "维护支局负责人",
+      "note": "此前 chats.json 里误标为客户，需修正",
+      "scope": [
+        "弱电",
+        "施工",
+        "点位",
+        "图纸",
+        "监控",
+        "无线",
+        "录像",
+        "报价",
+        "核算"
+      ]
+    },
+    {
+      "person_id": "p_huangzong",
+      "name": "赵敏",
+      "aliases": [
+        "赵总",
+        "甲赵总",
+        "赵敏"
+      ],
+      "org_id": "org_huabo",
+      "role": "总经理",
+      "note": "三个称呼合并依据：同一群内头像一致 + 客户方唯一决策人",
+      "scope": [
+        "合同",
+        "签约",
+        "商务",
+        "付款"
+      ]
+    },
+    {
+      "person_id": "p_wuzong",
+      "name": "钱总",
+      "aliases": [],
+      "org_id": "org_kenaida",
+      "role": "IT 负责人",
+      "note": "与孙婷同姓，但不是同一人，禁止按姓氏合并",
+      "scope": [
+        "数据",
+        "系统",
+        "软件",
+        "验收"
+      ]
+    },
+    {
+      "person_id": "p_wutingting",
+      "name": "孙婷",
+      "aliases": [],
+      "org_id": "org_jianfeng",
+      "role": "材料对接人",
+      "note": "提供验收单/到货通知单/发票等付款材料",
+      "scope": [
+        "材料",
+        "发票",
+        "签收",
+        "原件",
+        "寄"
+      ]
+    },
+    {
+      "person_id": "p_wangzong",
+      "name": "周总",
+      "aliases": [],
+      "org_id": "org_sumu",
+      "role": "软件供应商",
+      "note": "待确认：周总与'己软件'的对应关系",
+      "scope": [
+        "截图",
+        "软件",
+        "系统"
+      ]
+    },
+    {
+      "person_id": "p_shenli",
+      "name": "郑立",
+      "aliases": [
+        "数码城 郑立"
+      ],
+      "org_id": "org_dx",
+      "role": "数改专家",
+      "note": "待确认：是电信内部专家还是外部顾问",
+      "scope": [
+        "验收单",
+        "合同",
+        "报价",
+        "明细账",
+        "版式",
+        "制度",
+        "审计"
+      ]
+    },
+    {
+      "person_id": "p_xiaoming",
+      "name": "吴明",
+      "aliases": [],
+      "org_id": "org_dx_xinchan",
+      "role": "验收支出负责人",
+      "note": "原文写作'录收支出负责人'，疑为'验收'笔误，待确认",
+      "scope": [
+        "付款",
+        "支出",
+        "账"
+      ]
+    },
+    {
+      "person_id": "p_zhaoguojie",
+      "name": "陈杰",
+      "aliases": [],
+      "org_id": null,
+      "role": "待确认",
+      "note": "2026-11 乙面访到场；归属方与角色待确认",
+      "scope": []
+    },
+    {
+      "person_id": "p_system",
+      "name": "微信系统",
+      "aliases": [
+        "系统"
+      ],
+      "org_id": "org_wechat",
+      "role": "系统消息",
+      "note": "加群提示等，归为噪音但不删除",
+      "scope": []
+    },
+    {
+      "person_id": "p_zhaosaixia",
+      "name": "刘敏",
+      "aliases": [
+        "丁_^刘敏",
+        "赛霞"
+      ],
+      "org_id": "org_jinkai",
+      "role": "项目对接（客户）",
+      "scope": [
+        "制度",
+        "盖章",
+        "公章",
+        "落款",
+        "审计"
+      ],
+      "note": "客户侧对接人；群内称'丁_^刘敏'"
+    }
+  ]
+}
